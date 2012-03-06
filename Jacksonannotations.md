@@ -6,7 +6,7 @@ For older (Jackson 1.x) annotations, refer to [FasterXML Wiki](http://wiki.faste
 
 All annotations include a brief explanation, and (in near future!) a link to full explanation with basic usage examples.
 
-'''NOTE''': Contributions welcome!!!
+**NOTE**: Contributions welcome!!!
 
 ## Property Naming
 
