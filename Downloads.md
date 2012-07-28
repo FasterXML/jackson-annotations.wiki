@@ -8,8 +8,8 @@
 
 Current stable branch is 2.0:
 
-* Latest release: 2.0.4 (26-Jun-2012)
-* [[Jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.0.4/jackson-annotations-2.0.4.jar ]]
+* Latest release: 2.0.5 (27-Jul-2012)
+* [[Jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.0.5/jackson-annotations-2.0.5.jar ]]
 
 -----
 
