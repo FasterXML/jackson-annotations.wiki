@@ -11,6 +11,10 @@ Javadocs:
 * [[2.1.x | http://FasterXML.github.com/jackson-annotations/javadoc/2.1.0/]]
 * [[2.0.x | http://FasterXML.github.com/jackson-annotations/javadoc/2.0.5/]]
 
+Older Javadocs:
+
+* See [[1.x Javadocs | http://wiki.fasterxml.com/JacksonJavaDocs]] page.
+
 ## Downloads
 
 Note: only needed if using a build system that requires local jars; otherwise you can just use Maven repository.
