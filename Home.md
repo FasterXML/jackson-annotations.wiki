@@ -17,5 +17,5 @@ Note: only needed if using a build system that requires local jars; otherwise yo
 
 Also note that typically minor versions of Jackson components need to match, although usually older version of annotations will work with newer core versions (assuming same major version).
 
-* 2.1.0: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.1.0/jackson-annotations-xml-2.1.0.jar]] (released 08-Sep-2012)
+* 2.1.0: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.1.0/jackson-annotations-2.1.0.jar]] (released 08-Sep-2012)
 * 2.0.5: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.0.5/jackson-annotations-2.0.5.jar]] (released 05-Sep-2012)
