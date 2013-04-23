@@ -1,15 +1,11 @@
 # Jackson Core Annotations: download
 
-## Snapshots
-
-(no snapshots yet)
-
 ## Stable version
 
 Current stable branch is 2.0:
 
-* Latest release: 2.0.6 (05-Sep-2012)
-* [[Jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.0.6/jackson-annotations-2.0.6.jar ]]
+* Latest release: 2.2.0 (22-Apr-2013)
+* [[Jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.2.0/jackson-annotations-2.2.0.jar ]]
 
 -----
 
