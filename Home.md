@@ -8,6 +8,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 Javadocs:
 
+* [[2.2.x | http://FasterXML.github.com/jackson-annotations/javadoc/2.2.0/]]
 * [[2.1.x | http://FasterXML.github.com/jackson-annotations/javadoc/2.1.1/]]
 * [[2.0.x | http://FasterXML.github.com/jackson-annotations/javadoc/2.0.5/]]
 
@@ -21,5 +22,6 @@ Note: only needed if using a build system that requires local jars; otherwise yo
 
 Also note that typically minor versions of Jackson components need to match, although usually older version of annotations will work with newer core versions (assuming same major version).
 
+* 2.2.0: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.2.0/jackson-annotations-2.2.0.jar]] (22-Apr-2013)
 * 2.1.2: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.1.2/jackson-annotations-2.1.2.jar]] (04-Dec-2012)
 * 2.0.6: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.0.6/jackson-annotations-2.0.6.jar]] (05-Sep-2012)
