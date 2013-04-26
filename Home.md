@@ -16,6 +16,11 @@ Older Javadocs:
 
 * See [[1.x Javadocs | http://wiki.fasterxml.com/JacksonJavaDocs]] page.
 
+Notes on compatibility:
+
+* '2.1' has minor additions over '2.2', backwards compatible.
+* Versions `2.1` and `2.2` are identical -- no differences (no new annotations or annotation properties)
+
 ## Downloads
 
 Note: only needed if using a build system that requires local jars; otherwise you can just use Maven repository.
