@@ -4,22 +4,26 @@
 
 Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt) like all official Jackson components.
 
+FasterXML also explicitly allows users to alternatively license component under [Lesser GPL (LGPL) 2.1](http://www.gnu.org/copyleft/lesser.html).
+If so, they may want to repackage artifacts to reflect their choice of license to use.
+
 ## Documentation
 
-Javadocs:
+### Javadocs
 
 * [[2.2.x | http://FasterXML.github.com/jackson-annotations/javadoc/2.2.0/]]
 * [[2.1.x | http://FasterXML.github.com/jackson-annotations/javadoc/2.1.1/]]
 * [[2.0.x | http://FasterXML.github.com/jackson-annotations/javadoc/2.0.5/]]
 
-Older Javadocs:
+Older versions:
 
 * See [[1.x Javadocs | http://wiki.fasterxml.com/JacksonJavaDocs]] page.
 
-Notes on compatibility:
+### Related
 
-* '2.1' has minor additions over '2.0' (addition of `@JsonIdentityReference`), but fully backwards compatible.
-* Versions `2.1` and `2.2` are identical -- no differences (no new annotations or annotation properties)
+* [FasterXML Jackson Wiki](http://wiki.fasterxml.com/JacksonHome) has documentation for all Jackson 1.x modules (much of which is still relevant for 2.x as well)
+* [Jackson-docs](../jackson-docs) is the Jackson 2.x documentation hub
+* [Jackson Github portal](../jackson) contains links to all official Jackson components
 
 ## Downloads
 
@@ -30,3 +34,8 @@ Also note that typically minor versions of Jackson components need to match, alt
 * 2.2.1: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.2.0/jackson-annotations-2.2.1.jar]] (03-May-2013) -- note: only change from 2.2.0 is location of LICENSE file in jar
 * 2.1.5: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.1.2/jackson-annotations-2.1.5.jar]] (02-May-2012)
 * 2.0.6: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.0.6/jackson-annotations-2.0.6.jar]] (05-Sep-2012)
+
+### Notes on compatibility
+
+* '2.1' has minor additions over '2.0' (addition of `@JsonIdentityReference`), but fully backwards compatible.
+* Versions `2.1` and `2.2` are identical -- no differences (no new annotations or annotation properties)
