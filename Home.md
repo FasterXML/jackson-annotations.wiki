@@ -11,9 +11,10 @@ If so, they may want to repackage artifacts to reflect their choice of license t
 
 ### Javadocs
 
-* [[2.2.x | http://FasterXML.github.com/jackson-annotations/javadoc/2.2.0/]]
-* [[2.1.x | http://FasterXML.github.com/jackson-annotations/javadoc/2.1.1/]]
-* [[2.0.x | http://FasterXML.github.com/jackson-annotations/javadoc/2.0.5/]]
+* [[2.3 | http://FasterXML.github.com/jackson-annotations/javadoc/2.3.0/]]
+* [[2.2 | http://FasterXML.github.com/jackson-annotations/javadoc/2.2.0/]]
+* [[2.1 | http://FasterXML.github.com/jackson-annotations/javadoc/2.1.1/]]
+* [[2.0 | http://FasterXML.github.com/jackson-annotations/javadoc/2.0.5/]]
 
 Older versions:
 
