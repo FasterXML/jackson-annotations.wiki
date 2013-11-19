@@ -9,6 +9,8 @@ If so, they may want to repackage artifacts to reflect their choice of license t
 
 ## Documentation
 
+All general-purpose annotations are explained on separate [Jackson Annotations](Jackson-Annotations) page.
+
 ### Javadocs
 
 * [[2.3 | http://FasterXML.github.com/jackson-annotations/javadoc/2.3.0/]]
