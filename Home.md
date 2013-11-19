@@ -32,7 +32,8 @@ Note: only needed if using a build system that requires local jars; otherwise yo
 
 Also note that typically minor versions of Jackson components need to match, although usually older version of annotations will work with newer core versions (assuming same major version).
 
-* [[2.2.3 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.2.3/jackson-annotations-2.2.3.jar]] (03-May-2013) -- note: only change from 2.2.0 is location of LICENSE file in jar
+* [[2.3.0 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.3.0/jackson-annotations-2.3.0.jar]] (14-Nov-2013) -- adds `@JsonPropertyDescription`; `@JsonFilter` now applicable to properties, not just Classes
+* [[2.2.3 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.2.3/jackson-annotations-2.2.3.jar]] (13-Aug-2013) -- note: only change from 2.2.0 is location of LICENSE file in jar
 * [[2.1.5 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.1.2/jackson-annotations-2.1.5.jar]] (02-May-2012)
 * [[2.0.6 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.0.6/jackson-annotations-2.0.6.jar]] (05-Sep-2012)
 
