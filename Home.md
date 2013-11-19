@@ -4,12 +4,12 @@
 
 Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt) like all official Jackson components.
 
-FasterXML also explicitly allows users to alternatively license component under [Lesser GPL] 2.1](http://www.gnu.org/copyleft/lesser.html)(LGPL).
+FasterXML also explicitly allows users to alternatively license component under [Lesser GPL (LGPL) 2.1] (http://www.gnu.org/copyleft/lesser.html)(.
 If so, they may want to repackage artifacts to reflect their choice of license to use.
 
 ## Documentation
 
-All general-purpose annotations are explained on separate [Jackson Annotations](./Jackson-Annotations) page.
+All general-purpose annotations are explained on separate [Jackson Annotations](wiki/Jackson-Annotations) page.
 
 ### Javadocs
 
