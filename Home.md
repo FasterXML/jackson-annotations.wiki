@@ -32,12 +32,19 @@ Note: only needed if using a build system that requires local jars; otherwise yo
 
 Also note that typically minor versions of Jackson components need to match, although usually older version of annotations will work with newer core versions (assuming same major version).
 
-* [[2.3.0 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.3.0/jackson-annotations-2.3.0.jar]] (14-Nov-2013) -- adds `@JsonPropertyDescription`; `@JsonFilter` now applicable to properties, not just Classes
+* [[2.3.0 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.3.0/jackson-annotations-2.3.0.jar]] (14-Nov-2013) 
 * [[2.2.3 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.2.3/jackson-annotations-2.2.3.jar]] (13-Aug-2013) -- note: only change from 2.2.0 is location of LICENSE file in jar
 * [[2.1.5 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.1.2/jackson-annotations-2.1.5.jar]] (02-May-2012)
 * [[2.0.6 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.0.6/jackson-annotations-2.0.6.jar]] (05-Sep-2012)
 
 ### Notes on compatibility
 
-* '2.1' has minor additions over '2.0' (addition of `@JsonIdentityReference`), but fully backwards compatible.
-* Versions `2.1` and `2.2` are identical -- no differences (no new annotations or annotation properties)
+Starting with the baseline of 2.0, here are improvements over subsequence minor releases:
+
+* `2.1`
+    * Adds `@JsonIdentityReference` to indicate that value of annotated property should always be an Object Id, and never fully expanded reference
+    * `@JsonIdentityInfo.firstAsId` to force use of Object Id for the annotated type, even for the first reference
+* `2.2` has no new annotations or annotation properties
+* `2.3` has minor improvements over previous versions:
+    * `@JsonPropertyDescription` allows annotating properties for JSON Schema generation
+    * `@JsonFilter` applicable to properties (Fields, Methods, Constructor parameters), not just `Class`es
