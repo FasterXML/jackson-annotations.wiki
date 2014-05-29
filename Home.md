@@ -10,6 +10,7 @@ All general-purpose annotations are explained on separate [Jackson Annotations](
 
 ### Javadocs
 
+* [[2.4 | http://FasterXML.github.com/jackson-annotations/javadoc/2.4.0/]]
 * [[2.3 | http://FasterXML.github.com/jackson-annotations/javadoc/2.3.0/]]
 * [[2.2 | http://FasterXML.github.com/jackson-annotations/javadoc/2.2.0/]]
 * [[2.1 | http://FasterXML.github.com/jackson-annotations/javadoc/2.1.1/]]
@@ -31,6 +32,7 @@ Note: only needed if using a build system that requires local jars; otherwise yo
 
 Also note that typically minor versions of Jackson components need to match, although usually older version of annotations will work with newer core versions (assuming same major version).
 
+* [[2.4.0 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.4.0/jackson-annotations-2.4.0.jar]] (29-May-2014) 
 * [[2.3.0 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.3.0/jackson-annotations-2.3.0.jar]] (14-Nov-2013) 
 * [[2.2.3 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.2.3/jackson-annotations-2.2.3.jar]] (13-Aug-2013) -- note: only change from 2.2.0 is location of LICENSE file in jar
 * [[2.1.5 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.1.2/jackson-annotations-2.1.5.jar]] (02-May-2012)
