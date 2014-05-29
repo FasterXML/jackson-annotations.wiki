@@ -40,12 +40,17 @@ Also note that typically minor versions of Jackson components need to match, alt
 
 ### Notes on compatibility
 
-Starting with the baseline of 2.0, here are improvements over subsequence minor releases:
+Starting with the baseline of 2.0, here are improvements over subsequent minor releases:
 
-* `2.1`
-    * Adds `@JsonIdentityReference` to indicate that value of annotated property should always be an Object Id, and never fully expanded reference
-    * `@JsonIdentityInfo.firstAsId` to force use of Object Id for the annotated type, even for the first reference
-* `2.2` has no new annotations or annotation properties
-* `2.3` has minor improvements over previous versions:
+* `2.4`:
+    * New properties
+        * `@JsonProperty.index`
+        * `@JsonRootName.namespace` (mostly for XML dataformat module)
+    * Allow `@JsonPropertyOrder` also for properties (to override class defaults for that property)
+* `2.3`:
     * `@JsonPropertyDescription` allows annotating properties for JSON Schema generation
     * `@JsonFilter` applicable to properties (Fields, Methods, Constructor parameters), not just `Class`es
+* `2.2` has no new annotations or annotation properties
+* `2.1`:
+    * Adds `@JsonIdentityReference` to indicate that value of annotated property should always be an Object Id, and never fully expanded reference
+    * `@JsonIdentityInfo.firstAsId` to force use of Object Id for the annotated type, even for the first reference
