@@ -10,7 +10,7 @@ All general-purpose annotations are explained on separate [Jackson Annotations](
 
 ### Javadocs
 
-* [[2.4 | http://FasterXML.github.com/jackson-annotations/javadoc/2.4.0/]]
+* [[2.4 | http://FasterXML.github.com/jackson-annotations/javadoc/2.4/]]
 * [[2.3 | http://FasterXML.github.com/jackson-annotations/javadoc/2.3.0/]]
 * [[2.2 | http://FasterXML.github.com/jackson-annotations/javadoc/2.2.0/]]
 * [[2.1 | http://FasterXML.github.com/jackson-annotations/javadoc/2.1.1/]]
