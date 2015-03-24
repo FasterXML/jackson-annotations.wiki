@@ -11,6 +11,9 @@ All annotations include a brief explanation, and (in near future!) a link to ful
 ## Property Naming
 
 * `@JsonProperty` (also indicates that property is to be included) is used to indicate external property name, name used in data format (JSON or one of other supported data formats)
+    * `@JsonProperty.value`: name to use
+    * `@JsonProperty.index`: physical index to use, if dataformat (other than JSON) is index-based
+    * `@JsonProperty.defaultValue`: textual default value defined as metadata. **NOTE**: core databind does NOT make any use of this value; it is currently only exposed to extension modules.
 
 ## Property Inclusion
 
