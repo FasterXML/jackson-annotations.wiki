@@ -28,7 +28,7 @@ All annotations include a brief explanation, and (in near future!) a link to ful
 ## Property documentation, metadata
 
 * `@JsonPropertyDescription` (added in 2.3): Annotation used to define a human readable description for a logical property.
-    * Not use by core databinding, but is used by [JSON Schema generator](../../../jackson-module-jsonSchema) for adding description in schema.
+    * Not use by core databinding, but is used by [JSON Schema generator](../../jackson-module-jsonSchema) for adding description in schema.
 
 ## Deserialization and Serialization details
 
