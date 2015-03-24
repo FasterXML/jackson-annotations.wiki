@@ -10,7 +10,7 @@ All annotations include a brief explanation, and (in near future!) a link to ful
 
 ## Property Naming
 
-* @JsonProperty (also indicates that property is to be included) is used to indicate external property name, name used in data format (JSON or one of other supported data formats)
+* `@JsonProperty` (also indicates that property is to be included) is used to indicate external property name, name used in data format (JSON or one of other supported data formats)
 
 ## Property Inclusion
 
