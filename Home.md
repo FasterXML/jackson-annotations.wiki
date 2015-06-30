@@ -24,8 +24,8 @@ Older versions:
 ### Related
 
 * [FasterXML Jackson Wiki](http://wiki.fasterxml.com/JacksonHome) has documentation for all Jackson 1.x modules (much of which is still relevant for 2.x as well)
-* [Jackson-docs](../jackson-docs) is the Jackson 2.x documentation hub
-* [Jackson Github portal](../jackson) contains links to all official Jackson components
+* [Jackson-docs](../../jackson-docs) is the Jackson 2.x documentation hub
+* [Jackson Github portal](../../jackson) contains links to all official Jackson components
 
 ## Downloads
 
