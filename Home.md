@@ -34,6 +34,7 @@ Note: only needed if using a build system that requires local jars; otherwise yo
 
 Also note that typically minor versions of Jackson components need to match, although usually older version of annotations will work with newer core versions (assuming same major version).
 
+* [[2.6.0 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.6.0/jackson-annotations-2.6.0.jar]] (17-Jul-2015) 
 * [[2.5.0 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.5.0/jackson-annotations-2.5.0.jar]] (01-Jan-2015) 
 * [[2.4.0 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.4.0/jackson-annotations-2.4.0.jar]] (29-May-2014) 
 * [[2.3.0 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.3.0/jackson-annotations-2.3.0.jar]] (14-Nov-2013) 
@@ -45,6 +46,12 @@ Also note that typically minor versions of Jackson components need to match, alt
 
 Starting with the baseline of 2.0, here are improvements over subsequent minor releases:
 
+* `2.6`:
+* `2.5`:
+    * New properties
+        * `@JsonCreator.mode` to explicitly choose between `Mode.DELEGATING` and `Mode.PROPERTIES`, for special case of 1-argument Creator methods
+    * Changes to applicability
+        * Allow `@JsonView` to be used for method parameters too
 * `2.4`:
     * New properties
         * `@JsonProperty.index`
