@@ -62,7 +62,7 @@ All annotations include a brief explanation, and (in near future!) a link to ful
 ### Object references, identity
 
 * `@JsonManagedReference`, `@JsonBackReference`: pair of annotations used to indicate and handle parent/child relationships expressed with pair of matching properties
-* `@JsonIdentityInfo`: class/property annotation used to indicate that `Object Identity` is to be used when serializing/deserializing values, such that multiple references to a single Java Object can be properly deserialized. This can used to properly deal with cyclic object graphs and directed-acyclic graphs.
+* `@JsonIdentityInfo`: class/property annotation used to indicate that `Object Identity` is to be used when serializing/deserializing values, such that multiple references to a single Java Object can be properly deserialized. This can be used to properly deal with cyclic object graphs and directed-acyclic graphs.
 
 ### Meta-annotations
 
