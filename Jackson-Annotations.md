@@ -42,6 +42,7 @@ All annotations include a brief explanation, and (in near future!) a link to ful
 * `@JsonAnySetter`: annotation used for defining a two-argument method as "any setter", used for deserializing values of otherwise unmapped JSON properties
 * `@JsonCreator`: annotation used for indicating that a constructor or static factory method should be used for creating value instances during deserialization.
 * `@JsonSetter`: alternative to @JsonProperty, for marking that specified method is a "setter-method"
+* `@JsonEnumDefaultValue` : annotation used for defining a default value when deserializing unknown Enum values. Requires config `READ_UNKNOWN_ENUM_VALUES_USING_DEFAULT_VALUE` feature to be enabled.
 
 ### Serialization details
 
@@ -90,4 +91,3 @@ also note that annotations are NOT shared (that is, deserializer is NOT passed m
 ## Related
 
 It is also possible to use [JAXB annotations](https://github.com/FasterXML/jackson-module-jaxb-annotations) in addition to or instead of these core annotations.
-
