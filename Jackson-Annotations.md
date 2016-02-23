@@ -42,7 +42,7 @@ All annotations include a brief explanation, and (in near future!) a link to ful
 * `@JsonAnySetter`: annotation used for defining a two-argument method as "any setter", used for deserializing values of otherwise unmapped JSON properties
 * `@JsonCreator`: annotation used for indicating that a constructor or static factory method should be used for creating value instances during deserialization.
 * `@JsonSetter`: alternative to @JsonProperty, for marking that specified method is a "setter-method"
-* `@JsonEnumDefaultValue` : annotation used for defining a default value when deserializing unknown Enum values. Requires config `READ_UNKNOWN_ENUM_VALUES_USING_DEFAULT_VALUE` feature to be enabled.
+* `@JsonEnumDefaultValue` (added in 2.8): annotation used for defining a default value when deserializing unknown Enum values. Requires config `READ_UNKNOWN_ENUM_VALUES_USING_DEFAULT_VALUE` feature to be enabled. See example snippet in [Deserialization Features](https://github.com/FasterXML/jackson-databind/wiki/Deserialization-Features#value-conversions-coercion)
 
 ### Serialization details
 
