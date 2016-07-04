@@ -10,6 +10,7 @@ All general-purpose annotations are explained on separate [Jackson Annotations](
 
 ### Javadocs
 
+* [[2.8 | http://FasterXML.github.com/jackson-annotations/javadoc/2.8/]]
 * [[2.7 | http://FasterXML.github.com/jackson-annotations/javadoc/2.7/]]
 * [[2.6 | http://FasterXML.github.com/jackson-annotations/javadoc/2.6/]]
 * [[2.5 | http://FasterXML.github.com/jackson-annotations/javadoc/2.5/]]
@@ -35,6 +36,7 @@ Note: only needed if using a build system that requires local jars; otherwise yo
 
 Also note that typically minor versions of Jackson components need to match, although usually older version of annotations will work with newer core versions (assuming same major version).
 
+* [[2.8.0 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.7.0/jackson-annotations-2.7.0.jar]] (04-Jul-2016) 
 * [[2.7.0 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.7.0/jackson-annotations-2.7.0.jar]] (10-Jan-2016) 
 * [[2.6.0 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.6.0/jackson-annotations-2.6.0.jar]] (17-Jul-2015) 
 * [[2.5.0 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.5.0/jackson-annotations-2.5.0.jar]] (01-Jan-2015) 
@@ -48,7 +50,22 @@ Also note that typically minor versions of Jackson components need to match, alt
 
 Starting with the baseline of 2.0, here are improvements over subsequent minor releases:
 
+* `2.8`:
+    * `@JsonEnumDefaultValue` for indicating default enum choice if no real match found
+    * New enum values
+        * `JsonFormat.Shape.NATURAL`
+        * `JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_PROPERTIES`
+        * `JsonFormat.Feature#ADJUST_DATES_TO_CONTEXT_TIME_ZONE`
+* `2.7`:
+    * `@JsonClassDescription` to support things like JSON Schema generation
+    * Add new `ObjectIdGenerator` implementation `StringIdGenerator` to allow arbitrary `String` Object Id usage
 * `2.6`:
+    * New properties
+        * `@JsonFormat(with=Feature.xxx)` to support things like `DeserializationFeature.WRITE_SINGLE_ELEM_ARRAYS_UNWRAPPED` on per-property basis.
+        * `@JsonIgnoreProperties.allowGetters`, `@JsonIgnoreProperties.allowSetters`
+        * `@JsonProperty.access`
+    * New enum values
+        * `JsonInclude.Include.NON_ABSENT`
 * `2.5`:
     * New properties
         * `@JsonCreator.mode` to explicitly choose between `Mode.DELEGATING` and `Mode.PROPERTIES`, for special case of 1-argument Creator methods
