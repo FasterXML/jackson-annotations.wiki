@@ -18,7 +18,7 @@ All general-purpose annotations are explained on separate [Jackson Annotations](
 * [[2.3 | http://FasterXML.github.com/jackson-annotations/javadoc/2.3.0/]]
 * [[2.2 | http://FasterXML.github.com/jackson-annotations/javadoc/2.2.0/]]
 * [[2.1 | http://FasterXML.github.com/jackson-annotations/javadoc/2.1.1/]]
-* [[2.0 | http://FasterXML.github.com/jackson-annotations/javadoc/2.0.5/]]
+* [[2.0 | http://FasterXML.github.com/jackson-annotations/javadoc/2.0.0/]]
 
 Older versions:
 
