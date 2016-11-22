@@ -18,7 +18,9 @@ All annotations include a brief explanation, and (in near future!) a link to ful
 ### Property Inclusion
 
 * `@JsonAutoDetect`: class annotation used for overriding property introspection definitions
-* `@JsonIgnore`: simple annotation to use for ignoring specified properties
+* `@JsonIgnore`: simple annotation to use for ignoring specified properties:
+    * Only needs to be added to one of accessors/mutators (field, getter/setter, constructor parameter), but will have effect on the "whole" property: that is, adding annotation to a "getter" will also disable "setter"
+        * ... unless "setter" has `@JsonProperty`, in which case this is considered a "split property" with enabled "setter" but no "getter" ("read-only", so that property may be read from input, but is not written output)
 * `@JsonIgnoreProperties`: per-class annotation to list properties to ignore, or to indicate that any unknown properties are to be ignored.
     * On serialization, ```@JsonIgnoreProperties({"prop1", "prop2"})``` ignores listed properties
     * On deserialization, ```@JsonIgnoreProperties(ignoreUnknown=true)``` ignores properties that don't have getter/setters
