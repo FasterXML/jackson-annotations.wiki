@@ -53,7 +53,14 @@ Also note that typically minor versions of Jackson components need to match, alt
 Starting with the baseline of 2.0, here are improvements over subsequent minor releases:
 
 * `2.9`:
-    * TO BE WRITTEN
+    * `JsonInclude.Include.CUSTOM` for fully custom property-serialization filters
+    * `JsonSetter.nulls`, `JsonSetter.contentNulls` for configurable null handling
+    * `JsonFormat.lenient` to allow configuring lenience of date/time deserializers
+    * Allow `@JsonValue` on fields
+    * Add `enabled` for `@JsonAnyGetter`, `@JsonAnySetter`, to allow disabling via mix-ins
+    * `@JsonMerge` to support (deep) merging of properties
+    * `@JsonAlias` annotation to allow specifying alternate names for a property
+    * Allow use of `@JsonView` on classes, to specify Default View to use on non-annotated properties.
 * `2.8`:
     * `@JsonEnumDefaultValue` for indicating default enum choice if no real match found
     * New enum values
