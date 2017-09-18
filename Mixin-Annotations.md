@@ -1,1 +1,1 @@
-See http://wiki.fasterxml.com/JacksonMixInAnnotations
+See https://github.com/FasterXML/jackson-docs/wiki/JacksonMixInAnnotations
