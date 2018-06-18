@@ -21,13 +21,8 @@ All general-purpose annotations are explained on separate [Jackson Annotations](
 * [[2.1 | http://FasterXML.github.com/jackson-annotations/javadoc/2.1.1/]]
 * [[2.0 | http://FasterXML.github.com/jackson-annotations/javadoc/2.0.0/]]
 
-Older versions:
-
-* See [[1.x Javadocs | http://wiki.fasterxml.com/JacksonJavaDocs]] page.
-
 ### Related
 
-* [FasterXML Jackson Wiki](http://wiki.fasterxml.com/JacksonHome) has documentation for all Jackson 1.x modules (much of which is still relevant for 2.x as well)
 * [Jackson-docs](../../jackson-docs) is the Jackson 2.x documentation hub
 * [Jackson Github portal](../../jackson) contains links to all official Jackson components
 
