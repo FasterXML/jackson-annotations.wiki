@@ -2,8 +2,6 @@
 
 This page lists all general-purpose Jackson 2.0 annotations, grouped by functionality.
 
-For older (Jackson 1.x) annotations, refer to [FasterXML Wiki](http://wiki.fasterxml.com/JacksonAnnotations).
-
 All annotations include a brief explanation, and (in near future!) a link to full explanation with basic usage examples.
 
 **NOTE**: Contributions welcome!!!
