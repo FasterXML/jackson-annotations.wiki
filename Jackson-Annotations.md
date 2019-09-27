@@ -48,6 +48,13 @@ All annotations include a brief explanation, and (in near future!) a link to ful
 ### Deserialization and Serialization details
 
 * `@JsonFormat`: general annotation that has per-type behavior; can be used for example to specify format to use when serializing Date/Time values.
+    * `lenient` (boolean)
+    * `locale` (String)
+    * `pattern` (String)
+    * `shape` (`Shape`)
+    * `timezone` (String)
+    * `with` (`JsonFormat.Feature[]`)
+    * `without` (`JsonFormat.Feature[]`)
 * `@JsonUnwrapped`: property annotation used to define that value should be "unwrapped" when serialized (and wrapped again when deserializing), resulting in flattening of data structure, compared to POJO structure.
 * `@JsonView`: property annotation used for defining View(s) in which property will be included for serialization, deserialization.
 
