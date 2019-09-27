@@ -110,4 +110,4 @@ also note that annotations are NOT shared (that is, deserializer is NOT passed m
 
 ## Related
 
-It is also possible to use [JAXB annotations](https://github.com/FasterXML/jackson-module-jaxb-annotations) in addition to or instead of these core annotations.
+It is also possible to use [JAXB annotations](https://github.com/FasterXML/jackson-modules-base) in addition to or instead of these core annotations.
