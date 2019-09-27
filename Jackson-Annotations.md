@@ -17,7 +17,20 @@ All annotations include a brief explanation, and (in near future!) a link to ful
 
 ### Property Inclusion
 
-* `@JsonAutoDetect`: class annotation used for overriding property introspection definitions
+* `@JsonAutoDetect`: class annotation used for overriding property introspection definitions.
+    * Settings for different accessor types using separate properties:
+        * `creatorVisibility` for detecting Constructors as Creator methods (and for small number of "well-known" static factory methods like `valueOf()`)
+        * `fieldVisibility` for detecting Java object fields
+        * `getterVisibility` for detecting "getters": no-argument value returning methods with names starting with "get"-prefix
+        * `isGetterVisibility` for detecting `boolean`/`Boolean`-returning, no-argument methods with names starting with "is"-prefix
+        * `setterVisibility` for detecting "setters": single-argument taking methods with name starting with "set"-prefix
+    * All properties use `Visibility` level as value:
+        * ANY: accessor of implied type auto-detected regardless of its visibility
+        * NON_PRIVATE: accessor of implied type auto-detected if its visibility is anything other than `private`
+        * PROTECTED_AND_PUBLIC: accessor of implied type auto-detected if it is either `public` or `protected`
+        * PUBLIC_ONLY: accessor of implied type auto-detected only if it is `public`
+        * NONE: accessor of implied type never auto-detected
+        * DEFAULT: pseudo-value indicating "use global defaults" (also default value for above-listed annotation properties)
 * `@JsonIgnore`: simple annotation to use for ignoring specified properties:
     * Only needs to be added to one of accessors/mutators (field, getter/setter, constructor parameter), but will have effect on the "whole" property: that is, adding annotation to a "getter" will also disable "setter"
         * ... unless "setter" has `@JsonProperty`, in which case this is considered a "split property" with enabled "setter" but no "getter" ("read-only", so that property may be read from input, but is not written output)
