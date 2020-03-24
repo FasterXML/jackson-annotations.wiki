@@ -18,10 +18,10 @@ All general-purpose annotations are explained on separate [Jackson Annotations](
 * [2.6](http://FasterXML.github.com/jackson-annotations/javadoc/2.6/)
 * [2.5](http://FasterXML.github.com/jackson-annotations/javadoc/2.5/)
 * [2.4](http://FasterXML.github.com/jackson-annotations/javadoc/2.4/)
-* [[2.3 | http://FasterXML.github.com/jackson-annotations/javadoc/2.3.0/]]
-* [[2.2 | http://FasterXML.github.com/jackson-annotations/javadoc/2.2.0/]]
-* [[2.1 | http://FasterXML.github.com/jackson-annotations/javadoc/2.1.1/]]
-* [[2.0 | http://FasterXML.github.com/jackson-annotations/javadoc/2.0.0/]]
+* [[2.3 | http://FasterXML.github.com/jackson-annotations/javadoc/2.3/]]
+* [[2.2 | http://FasterXML.github.com/jackson-annotations/javadoc/2.2/]]
+* [[2.1 | http://FasterXML.github.com/jackson-annotations/javadoc/2.1/]]
+* [[2.0 | http://FasterXML.github.com/jackson-annotations/javadoc/2.0/]]
 
 ### Related
 
@@ -37,7 +37,7 @@ Also note that typically minor versions of Jackson components need to match, alt
 * [2.10.0](http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.10.0/jackson-annotations-2.10.0.jar) (26-Sep-2019) 
 * [2.9.0](http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.9.0/jackson-annotations-2.9.0.jar) (30-Jul-2017) 
 * [2.8.0](http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.8.0/jackson-annotations-2.8.0.jar) (04-Jul-2016)
-* [[2.7.0 | http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.7.0/jackson-annotations-2.7.0.jar]] (10-Jan-2016) 
+* [2.7.0](http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.7.0/jackson-annotations-2.7.0.jar) (10-Jan-2016) 
 * For older version, just checkout out `http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/` folder
 
 ### Notes on compatibility
