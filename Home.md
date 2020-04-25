@@ -10,7 +10,7 @@ All general-purpose annotations are explained on separate [Jackson Annotations](
 
 ### Javadocs
 
-* [2.11 (rc1)](http://FasterXML.github.com/jackson-annotations/javadoc/2.11.rc1/) (Note: pre-release/release candidate)
+* [2.11](http://FasterXML.github.com/jackson-annotations/javadoc/2.11/)
 * [2.10](http://FasterXML.github.com/jackson-annotations/javadoc/2.10/)
 * [2.9](http://FasterXML.github.com/jackson-annotations/javadoc/2.9/)
 * [2.8](http://FasterXML.github.com/jackson-annotations/javadoc/2.8/)
@@ -18,10 +18,10 @@ All general-purpose annotations are explained on separate [Jackson Annotations](
 * [2.6](http://FasterXML.github.com/jackson-annotations/javadoc/2.6/)
 * [2.5](http://FasterXML.github.com/jackson-annotations/javadoc/2.5/)
 * [2.4](http://FasterXML.github.com/jackson-annotations/javadoc/2.4/)
-* [[2.3 | http://FasterXML.github.com/jackson-annotations/javadoc/2.3/]]
-* [[2.2 | http://FasterXML.github.com/jackson-annotations/javadoc/2.2/]]
-* [[2.1 | http://FasterXML.github.com/jackson-annotations/javadoc/2.1/]]
-* [[2.0 | http://FasterXML.github.com/jackson-annotations/javadoc/2.0/]]
+* [2.3](http://FasterXML.github.com/jackson-annotations/javadoc/2.3/)
+* [2.2](http://FasterXML.github.com/jackson-annotations/javadoc/2.2/)
+* [2.1](http://FasterXML.github.com/jackson-annotations/javadoc/2.1/)
+* [2.0](http://FasterXML.github.com/jackson-annotations/javadoc/2.0/)
 
 ### Related
 
@@ -34,6 +34,7 @@ Note: only needed if using a build system that requires local jars; otherwise yo
 
 Also note that typically minor versions of Jackson components need to match, although usually older version of annotations will work with newer core versions (assuming same major version).
 
+* [2.11.0](http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.11.0/jackson-annotations-2.11.0.jar) (26-Apr-2020) 
 * [2.10.0](http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.10.0/jackson-annotations-2.10.0.jar) (26-Sep-2019) 
 * [2.9.0](http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.9.0/jackson-annotations-2.9.0.jar) (30-Jul-2017) 
 * [2.8.0](http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.8.0/jackson-annotations-2.8.0.jar) (04-Jul-2016)
@@ -44,6 +45,7 @@ Also note that typically minor versions of Jackson components need to match, alt
 
 Starting with the baseline of 2.0, here are improvements over subsequent minor releases:
 
+* `2.11`: No changes since 2.10
 * `2.10`:
     * Add `JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_PROPERTIES` (to match `MapperFeature`)
     * Add `JsonFormat.Shape.BINARY`
