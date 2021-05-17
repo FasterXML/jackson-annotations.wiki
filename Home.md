@@ -10,19 +10,19 @@ All general-purpose annotations are explained on separate [Jackson Annotations](
 
 ### Javadocs
 
-* [2.12](http://FasterXML.github.com/jackson-annotations/javadoc/2.12/)
-* [2.11](http://FasterXML.github.com/jackson-annotations/javadoc/2.11/)
-* [2.10](http://FasterXML.github.com/jackson-annotations/javadoc/2.10/)
-* [2.9](http://FasterXML.github.com/jackson-annotations/javadoc/2.9/)
-* [2.8](http://FasterXML.github.com/jackson-annotations/javadoc/2.8/)
-* [2.7](http://FasterXML.github.com/jackson-annotations/javadoc/2.7/)
-* [2.6](http://FasterXML.github.com/jackson-annotations/javadoc/2.6/)
-* [2.5](http://FasterXML.github.com/jackson-annotations/javadoc/2.5/)
-* [2.4](http://FasterXML.github.com/jackson-annotations/javadoc/2.4/)
-* [2.3](http://FasterXML.github.com/jackson-annotations/javadoc/2.3/)
-* [2.2](http://FasterXML.github.com/jackson-annotations/javadoc/2.2/)
-* [2.1](http://FasterXML.github.com/jackson-annotations/javadoc/2.1/)
-* [2.0](http://FasterXML.github.com/jackson-annotations/javadoc/2.0/)
+* [2.12](http://FasterXML.github.io/jackson-annotations/javadoc/2.12/)
+* [2.11](http://FasterXML.github.io/jackson-annotations/javadoc/2.11/)
+* [2.10](http://FasterXML.github.io/jackson-annotations/javadoc/2.10/)
+* [2.9](http://FasterXML.github.io/jackson-annotations/javadoc/2.9/)
+* [2.8](http://FasterXML.github.io/jackson-annotations/javadoc/2.8/)
+* [2.7](http://FasterXML.github.io/jackson-annotations/javadoc/2.7/)
+* [2.6](http://FasterXML.github.io/jackson-annotations/javadoc/2.6/)
+* [2.5](http://FasterXML.github.io/jackson-annotations/javadoc/2.5/)
+* [2.4](http://FasterXML.github.io/jackson-annotations/javadoc/2.4/)
+* [2.3](http://FasterXML.github.io/jackson-annotations/javadoc/2.3/)
+* [2.2](http://FasterXML.github.io/jackson-annotations/javadoc/2.2/)
+* [2.1](http://FasterXML.github.io/jackson-annotations/javadoc/2.1/)
+* [2.0](http://FasterXML.github.io/jackson-annotations/javadoc/2.0/)
 
 ### Related
 
