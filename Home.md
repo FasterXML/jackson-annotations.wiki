@@ -10,6 +10,7 @@ All general-purpose annotations are explained on separate [Jackson Annotations](
 
 ### Javadocs
 
+* [2.13](http://FasterXML.github.io/jackson-annotations/javadoc/2.13/)
 * [2.12](http://FasterXML.github.io/jackson-annotations/javadoc/2.12/)
 * [2.11](http://FasterXML.github.io/jackson-annotations/javadoc/2.11/)
 * [2.10](http://FasterXML.github.io/jackson-annotations/javadoc/2.10/)
@@ -35,7 +36,8 @@ Note: only needed if using a build system that requires local jars; otherwise yo
 
 Also note that typically minor versions of Jackson components need to match, although usually older version of annotations will work with newer core versions (assuming same major version).
 
-* [2.12.0](http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.121.0/jackson-annotations-2.12.0.jar) (29-Nov-2020) 
+* [2.13.0](http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.13.0/jackson-annotations-2.13.0.jar) (30-Sep-2021) 
+* [2.12.0](http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.12.0/jackson-annotations-2.12.0.jar) (29-Nov-2020) 
 * [2.11.0](http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.11.0/jackson-annotations-2.11.0.jar) (26-Apr-2020) 
 * [2.10.0](http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.10.0/jackson-annotations-2.10.0.jar) (26-Sep-2019) 
 * [2.9.0](http://repo2.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.9.0/jackson-annotations-2.9.0.jar) (30-Jul-2017) 
@@ -47,6 +49,7 @@ Also note that typically minor versions of Jackson components need to match, alt
 
 Starting with the baseline of 2.0, here are improvements over subsequent minor releases:
 
+* `2.13`: No changes since 2.12
 * `2.12`:
     * `JsonSubType.Type` should accept array of names
     * Add `@JsonIncludeProperties`
