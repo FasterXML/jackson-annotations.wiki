@@ -1,4 +1,4 @@
-# Jackson Core Annotations
+# Jackson Core: Annotations
 
 ## Licensing
 
