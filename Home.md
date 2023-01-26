@@ -10,21 +10,8 @@ All general-purpose annotations are explained on separate [Jackson Annotations](
 
 ### Javadocs
 
-* [2.14](http://FasterXML.github.io/jackson-annotations/javadoc/2.14/)
-* [2.13](http://FasterXML.github.io/jackson-annotations/javadoc/2.13/) (no changes since 2.12)
-* [2.12](http://FasterXML.github.io/jackson-annotations/javadoc/2.12/)
-* [2.11](http://FasterXML.github.io/jackson-annotations/javadoc/2.11/) (no changes since 2.10)
-* [2.10](http://FasterXML.github.io/jackson-annotations/javadoc/2.10/)
-* [2.9](http://FasterXML.github.io/jackson-annotations/javadoc/2.9/)
-* [2.8](http://FasterXML.github.io/jackson-annotations/javadoc/2.8/)
-* [2.7](http://FasterXML.github.io/jackson-annotations/javadoc/2.7/)
-* [2.6](http://FasterXML.github.io/jackson-annotations/javadoc/2.6/)
-* [2.5](http://FasterXML.github.io/jackson-annotations/javadoc/2.5/)
-* [2.4](http://FasterXML.github.io/jackson-annotations/javadoc/2.4/)
-* [2.3](http://FasterXML.github.io/jackson-annotations/javadoc/2.3/)
-* [2.2](http://FasterXML.github.io/jackson-annotations/javadoc/2.2/)
-* [2.1](http://FasterXML.github.io/jackson-annotations/javadoc/2.1/)
-* [2.0](http://FasterXML.github.io/jackson-annotations/javadoc/2.0/)
+* v2.x Javadoc for [jackson-annotations](https://www.javadoc.io/doc/com.fasterxml.jackson.core/jackson-annotations/latest)
+* v1.x Javadoc for [jackson-core-asl](https://www.javadoc.io/doc/org.codehaus.jackson/jackson-core-asl/1.9.13) (see package `org.codehaus.jackson.annotate`)
 
 ### Related
 
