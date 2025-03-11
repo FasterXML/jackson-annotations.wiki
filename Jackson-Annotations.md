@@ -45,11 +45,11 @@ All annotations include a brief explanation, and (in near future!) a link to ful
 
 ### Deserialization and Serialization details
 
-* `@JsonFormat`: general annotation that has per-type behavior; can be used for example to specify format to use when serializing Date/Time values.
+* `@JsonFormat`: general annotation that has per-type behavior; can be used for example to specify format to use when serializing and deserializing Date/Time values. It can also be used to change serialization of non-`String` types to be as JSON String (f.ex for "Stringified Numbers").
     * `lenient` (boolean)
     * `locale` (String)
     * `pattern` (String)
-    * `shape` (`Shape`)
+    * `shape` (`Shape`) -- use `Shape.STRING` to force "stringified" serialization of `Number`s
     * `timezone` (String)
     * `with` (`JsonFormat.Feature[]`)
     * `without` (`JsonFormat.Feature[]`)
