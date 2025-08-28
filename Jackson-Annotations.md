@@ -12,6 +12,7 @@ All annotations include a brief explanation, and (in near future!) a link to ful
     * `@JsonProperty.value`: name to use
     * `@JsonProperty.index`: physical index to use, if dataformat (other than JSON) is index-based
     * `@JsonProperty.defaultValue`: textual default value defined as metadata. **NOTE**: core databind does NOT make any use of this value; it is currently only exposed to extension modules.
+    * NOTE: if `@JsonIgnore` is used along with `@JsonProperty`, ignoral has higher precedence and property is NOT included (but see a note on `@JsonIgnore` wrt "split" properties!)
 
 ### Property Inclusion
 
